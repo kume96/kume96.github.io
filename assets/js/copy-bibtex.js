@@ -30,12 +30,3 @@ document.addEventListener("click", (event) => {
   copyBibtex(element);
 });
 
-document.addEventListener("keydown", (event) => {
-  if (event.key !== "Enter" && event.key !== " ") return;
-
-  const element = event.target.closest("span.copy-bibtex");
-  if (!element) return;
-
-  event.preventDefault();
-  copyBibtex(element);
-});
